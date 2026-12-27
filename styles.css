@@ -34,6 +34,10 @@ nav ul li a {
     text-decoration: none;
     font-weight: bold;
 }
+section.logo-section {
+    margin-top: 40px;
+}
+
 section {
     margin-bottom: 40px;
 }
@@ -42,6 +46,15 @@ div {
     margin: 0 auto;
     border-radius: 10px;
     
+}
+div.about-container {
+    margin-top: 40px;
+    background-color: #23c511;
+    color: #fff;
+    padding: 20px;
+}
+div.career-container, h2 {
+    color: #000;
 }
 div.career-container {
     margin-top: 40px;
@@ -61,7 +74,20 @@ div.footer-container {
         background-color: #a51e1e;
         color: #fff;
         margin-top: 40px;
-    }
+}
+section.career-section {
+    background-color: #23c511;
+    margin-top: 40px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+section.deals-section {
+    background-color: #23c511;
+    margin-top: 40px;
+    padding: 20px;
+    border-radius: 10px;
+}
 @media (max-width: 600px) {
     nav ul {
         flex-direction: column;
