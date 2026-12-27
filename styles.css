@@ -2,7 +2,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #23c511;
+    background-color: #ffffff;
 }
 
 main {
@@ -13,7 +13,7 @@ main {
    justify-content: center;
 }
 nav {
-    background-color: #1a1a1a;
+    background-color: #a51e1e;
     padding: 10px 0;
 }
 
@@ -40,15 +40,40 @@ section {
 div {
     max-width: 1200px;
     margin: 0 auto;
-    border-radius: 20px;
-    background-color: #ffff;
+    border-radius: 10px;
+    
 }
-@media (max-width: 768px) {
+div.career-container {
+    margin-top: 40px;
+    background-color: #23c511;
+    color: #fff;
+    padding: 20px;
+}
+div.bottom-container {
+    margin-top: 40px;
+    background-color: #23c511;
+    color: #fff;
+    padding: 20px;
+}
+div.footer-container {
+        text-align: center;
+        padding: 20px 0;
+        background-color: #a51e1e;
+        color: #fff;
+        margin-top: 40px;
+    }
+@media (max-width: 600px) {
     nav ul {
         flex-direction: column;
         align-items: center;
     }
     nav ul li {
         margin: 10px 0;
+    }
+    footer {
+        text-align: center;
+        padding: 20px 0;
+        background-color: #a51e1e;
+        color: #fff;
     }
 }
