@@ -14,6 +14,9 @@ main {
 nav {
     background-color: #a51e1e;
     padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 nav ul {
@@ -26,6 +29,8 @@ nav ul {
 
 nav ul li {
     margin: 0 15px;
+    display: flex;
+    align-items: center;
 }
 
 nav ul li a {
@@ -34,7 +39,7 @@ nav ul li a {
     font-weight: bold;
 }
 section.logo-section {
-    margin-top: 40px;
+    margin-top: 10px;
 }
 
 section {
@@ -87,18 +92,35 @@ section.deals-section {
     padding: 20px;
     border-radius: 10px;
 }
-@media (max-width: 600px) {
-    nav ul {
+ /* Promo Banner */
+section.promo-banner {
+        padding: 15px;
+        border-radius: 5px;
+        display: flex;
+        justify-content: center;
+    }
+
+@media (max-width: 300px) {
+    nav ul, nav ul li {
         flex-direction: column;
         align-items: center;
+        margin: 0 15px;
+        display: flex;  
+        justify-content: center;
+
     }
-    nav ul li {
-        margin: 10px 0;
-    }
+   
     footer {
         text-align: center;
         padding: 20px 0;
         background-color: #a51e1e;
         color: #fff;
     }
+    section.promo-banner-image {
+    width: 100%;
+    height: auto;
+    display: flex;
+    border-radius: 5px;
+    }
+   
 }
