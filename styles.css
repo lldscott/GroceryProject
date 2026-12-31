@@ -94,17 +94,52 @@ section.deals-section {
 }
  /* Promo Banner */
 section.promo-banner {
-        padding: 15px;
-        border-radius: 5px;
         display: flex;
         justify-content: center;
+        align-items: center;
+
     }
+
+     
+.carousel {
+    margin: 100px auto;
+    width: 90%;
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+/*.carousel::-webkit-scrollbar {
+   display: none;
+}*/
+
+.group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.card {
+    flex: 0 0 auto;
+    min-width: 100px;
+    height: 100px;
+    background-color: #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.monthly-advertisement {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
 @media (max-width: 300px) {
     nav ul, nav ul li {
         flex-direction: column;
         align-items: center;
-        margin: 0 15px;
+        margin:auto;
         display: flex;  
         justify-content: center;
 
@@ -116,11 +151,19 @@ section.promo-banner {
         background-color: #a51e1e;
         color: #fff;
     }
+    .logo-section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
     section.promo-banner-image {
     width: 100%;
     height: auto;
     display: flex;
     border-radius: 5px;
+        justify-content: center;
+        align-items: center;
     }
+   
    
 }
