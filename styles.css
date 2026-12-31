@@ -107,6 +107,7 @@ section.promo-banner {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
     overflow-x: auto;
+    overflow-y: hidden;
     gap: 10px;
 }
 /*.carousel::-webkit-scrollbar {
