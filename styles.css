@@ -104,7 +104,8 @@ section.promo-banner {
 .carousel {
     margin: 100px auto;
     width: 90%;
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
     overflow-x: auto;
     gap: 10px;
 }
@@ -120,9 +121,8 @@ section.promo-banner {
 }
 .card {
     flex: 0 0 auto;
-    min-width: 100px;
-    height: 100px;
-    background-color: #ccc;
+    min-width: 200px;
+    height: 200px;
     display: flex;
     justify-content: center;
     align-items: center;
