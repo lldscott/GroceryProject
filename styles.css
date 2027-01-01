@@ -1,5 +1,6 @@
 body {
-    font-family: Arial, sans-serif;
+    font-family: "Trirong", serif;
+    font-size: 20px;
     margin: 0;
     padding: 0;
     background-color: #ffffff;
@@ -39,7 +40,9 @@ nav ul li a {
     font-weight: bold;
 }
 section.logo-section {
-    margin-top: 10px;
+display: flex;
+justify-content: center;
+align-items: center;
 }
 
 section {
@@ -72,12 +75,13 @@ div.bottom-container {
     color: #fff;
     padding: 20px;
 }
-div.footer-container {
+div.footer-container, a {
         text-align: center;
         padding: 20px 0;
         background-color: #a51e1e;
         color: #fff;
         margin-top: 40px;
+        text-decoration: none;
 }
 section.career-section {
     background-color: #23c511;
@@ -101,7 +105,8 @@ section.promo-banner {
 
      
 .carousel {
-    margin: 100px auto;
+    margin: 50px auto;
+    margin-top: 50px;
     width: 90%;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
@@ -148,12 +153,14 @@ to {translate: -100%;}
 
     }
    
-    footer {
+    div.footer-container, a {
         text-align: center;
         padding: 20px 0;
         background-color: #a51e1e;
         color: #fff;
+        text-decoration: none;
     }
+    
     .logo-section {
         display: flex;
         justify-content: center;
