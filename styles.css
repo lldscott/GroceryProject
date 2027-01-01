@@ -148,6 +148,7 @@ to {translate: -100%;}
         justify-content: center;
         display: grid;
         font-size: 17px;
+        overflow: hidden;
 
     }
    
