@@ -140,6 +140,7 @@ to {translate: -100%;}
 }
 
 @media (max-width: 430px) {
+    /* Navigation and body for mobile */
     nav ul, nav ul li, body, main {
         flex-direction: column;
         align-items: center;
@@ -148,10 +149,10 @@ to {translate: -100%;}
         justify-content: center;
         display: grid;
         font-size: 17px;
-        overflow-x: hidden;
 
     }
    
+    /* Footer for mobile */
     div.footer-container, a {
         text-align: center;
         padding: 20px 0;
@@ -160,11 +161,15 @@ to {translate: -100%;}
         text-decoration: none;
     }
     
+    /* Logo section for mobile */
     .logo-section {
         display: flex;
         justify-content: center;
         align-items: center;
     }
+   
+   
+   /* Promo banner image for mobile */
     section.promo-banner-image {
     width: 100%;
     height: auto;
@@ -173,6 +178,12 @@ to {translate: -100%;}
         justify-content: center;
         align-items: center;
     }
+   /* About section for mobile */
+   
+   /* will need to adjust the borders for mobile */
+   
+   
+    /* Carousel for mobile */
 .carousel {
     margin: 50px auto;
     margin-top: 50px;
