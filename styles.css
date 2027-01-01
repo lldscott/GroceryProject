@@ -1,14 +1,11 @@
 body {
     font-family: "Trirong", serif;
     font-size: 20px;
-    margin: 0;
-    padding: 0;
     background-color: #ffffff;
 }
 main {
    align-items: center;
    display: flex;
-   flex-direction: column;
    text-align: center;
    justify-content: center;
 }
@@ -143,12 +140,13 @@ to {translate: -100%;}
 }
 
 @media (max-width: 430px) {
-    nav ul, nav ul li {
+    nav ul, nav ul li, body, main {
         flex-direction: column;
         align-items: center;
         margin:auto;
         display: flex;  
         justify-content: center;
+        display: grid;
 
     }
    
