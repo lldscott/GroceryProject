@@ -147,6 +147,7 @@ to {translate: -100%;}
         display: flex;  
         justify-content: center;
         display: grid;
+        font-size: 17px;
 
     }
    
