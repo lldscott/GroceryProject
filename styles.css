@@ -97,7 +97,6 @@ section.promo-banner {
         display: flex;
         justify-content: center;
         align-items: center;
-
     }
 
      
@@ -106,29 +105,32 @@ section.promo-banner {
     width: 90%;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
-    overflow-x: auto;
-    overflow-y: hidden;
-    gap: 10px;
 }
-/*.carousel::-webkit-scrollbar {
+.carousel::-webkit-scrollbar {
    display: none;
-}*/
+}
 
 .group {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 10px;
+    animation: spin 9s linear infinite;
+    padding-right: 1em;
 }
 .card {
-    flex: 0 0 auto;
-    min-width: 200px;
+    flex: 0 0 5em;
+    padding:1em;
     height: 600px;
-    display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 5px;
 }
+
+@keyframes spin {
+from {translate: 0;}
+to {translate: -100%;}
+}
+
 .monthly-advertisement {
     margin-top: 20px;
     display: flex;
@@ -165,6 +167,6 @@ section.promo-banner {
         justify-content: center;
         align-items: center;
     }
-   
-   
+
+
 }
